@@ -1,0 +1,17 @@
+{
+    "appId": "com.deo.electron-app",
+    "files": ["dist-electron", "dist-react"], 
+    "icon": "./ui/assets/react.svg",
+    "extraResources": ["dist-electron/preload.cjs"],
+    "mac": {
+        "target": "dmg"
+    },
+    "linux": {
+        "target": "AppImage",
+        "category": "Utility"
+    },
+    "win": {
+        "target": ["portable", "msi"],
+        "signAndEditExecutable": false
+    }
+}
